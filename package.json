@@ -1,0 +1,11 @@
+{
+  "name": "eventhub",
+  "version": "1.0.0",
+  "description": "Event Registration & Management System",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run db:seed"
+  }
+}

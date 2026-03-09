@@ -1,0 +1,106 @@
+﻿
+> event-mgmt-frontend@1.0.0 build
+> next build
+
+  Γû▓ Next.js 14.2.35
+
+node.exe : 
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : 
+NotSpecified    : 
+(:String) [], Rem    
+oteException
+    + 
+FullyQualifiedErr    
+orId : NativeComman    
+dError
+ 
+> Build error occurred
+Error: You cannot use 
+different slug names 
+for the same dynamic 
+path ('id' !== 'slug').
+    at handleSlug 
+(C:\Users\Bilva Dheeraj
+\Downloads\event-regist
+ration-main\event-regis
+tration-main\frontend\n
+ode_modules\next\dist\s
+hared\lib\router\utils\
+sorted-routes.js:94:31)
+    at UrlNode._insert 
+(C:\Users\Bilva Dheeraj
+\Downloads\event-regist
+ration-main\event-regis
+tration-main\frontend\n
+ode_modules\next\dist\s
+hared\lib\router\utils\
+sorted-routes.js:131:17
+)
+    at UrlNode._insert 
+(C:\Users\Bilva Dheeraj
+\Downloads\event-regist
+ration-main\event-regis
+tration-main\frontend\n
+ode_modules\next\dist\s
+hared\lib\router\utils\
+sorted-routes.js:142:40
+)
+    at UrlNode.insert 
+(C:\Users\Bilva Dheeraj
+\Downloads\event-regist
+ration-main\event-regis
+tration-main\frontend\n
+ode_modules\next\dist\s
+hared\lib\router\utils\
+sorted-routes.js:13:14)
+    at C:\Users\Bilva D
+heeraj\Downloads\event-
+registration-main\event
+-registration-main\fron
+tend\node_modules\next\
+dist\shared\lib\router\
+utils\sorted-routes.js:
+165:46
+    at Array.forEach 
+(<anonymous>)
+    at getSortedRoutes 
+(C:\Users\Bilva Dheeraj
+\Downloads\event-regist
+ration-main\event-regis
+tration-main\frontend\n
+ode_modules\next\dist\s
+hared\lib\router\utils\
+sorted-routes.js:165:21
+)
+    at C:\Users\Bilva D
+heeraj\Downloads\event-
+registration-main\event
+-registration-main\fron
+tend\node_modules\next\
+dist\build\index.js:625
+:65
+    at Span.traceFn 
+(C:\Users\Bilva Dheeraj
+\Downloads\event-regist
+ration-main\event-regis
+tration-main\frontend\n
+ode_modules\next\dist\t
+race\trace.js:147:20)
+    at C:\Users\Bilva D
+heeraj\Downloads\event-
+registration-main\event
+-registration-main\fron
+tend\node_modules\next\
+dist\build\index.js:624
+:89

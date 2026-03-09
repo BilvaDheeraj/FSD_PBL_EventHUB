@@ -1,0 +1,361 @@
+I want to build a production-ready full-stack web application called Event Creation and RSVP Management System for academic institutions.
+
+Project Context
+
+In academic institutions and technical communities, events such as workshops, seminars, hackathons, and club activities are frequently organized. However, many organizers still rely on informal methods like messaging apps, spreadsheets, or manual registration processes to manage participants. These approaches often lead to inefficient communication, difficulty tracking registrations, lack of centralized attendee data, and challenges in managing attendance during the event.
+
+The proposed project aims to develop a lightweight web-based Event Creation and RSVP Management application that enables organizers to quickly create event pages, share event details through a simple link, collect participant registrations, and manage attendee information efficiently. The system focuses on simplicity, accessibility, and practicality, making it suitable for college-level events.
+
+However, unlike a simple project, this application must be production-ready, scalable, and secure.
+
+Tech Stack (Preferred)
+
+Frontend:
+React + Next.js
+Tailwind CSS
+ShadCN UI or similar modern component library
+
+Backend:
+Node.js
+Express.js
+
+Database:
+PostgreSQL (via Prisma ORM)
+
+Authentication:
+JWT + OAuth (Google Login)
+
+Payments:
+Stripe or Razorpay integration
+
+Deployment:
+Docker support
+Environment variable configuration
+
+Core Features
+1. User Roles
+
+There should be three main roles:
+
+Admin
+
+Platform administrator.
+
+Permissions:
+
+manage colleges
+
+manage users
+
+moderate events
+
+platform analytics
+
+Organizer
+
+Usually a club, department, or college organizer.
+
+Permissions:
+
+create events
+
+manage participants
+
+download attendee list
+
+mark attendance
+
+send updates to participants
+
+Participant
+
+Students or attendees.
+
+Permissions:
+
+browse events
+
+register for events
+
+purchase tickets
+
+RSVP
+
+receive confirmation
+
+2. College-Based Event System
+
+The platform must support multi-college usage.
+
+Each organizer belongs to a college.
+
+When creating an event, the organizer can choose:
+
+Event Visibility Options
+
+Public Event
+Any student from any college can register.
+
+College Only Event
+Only students from the organizer's college can register.
+
+Invited Colleges
+Organizer can select specific colleges that are allowed to attend.
+
+3. Event Creation
+
+Organizers should be able to create events with:
+
+Event title
+
+Description
+
+Banner image
+
+Event category
+
+workshop
+
+hackathon
+
+seminar
+
+competition
+
+meetup
+
+Date & time
+
+Venue or Online link
+
+Max participants
+
+Registration deadline
+
+Visibility type (public / college-only / selected colleges)
+
+Ticket type
+
+4. Ticket System
+
+Each event can have:
+
+Free Event
+
+Registration only.
+
+Paid Event
+
+Participants must pay to register.
+
+Payment features:
+
+payment gateway integration (Stripe or Razorpay)
+
+ticket price
+
+payment confirmation
+
+payment receipt
+
+refund option (optional)
+
+5. Event Page
+
+Each event must automatically generate a shareable public link.
+
+Example:
+
+/events/hackathon-2026
+
+The page should display:
+
+banner
+
+event details
+
+organizer
+
+ticket price
+
+register button
+
+seats left
+
+countdown timer
+
+6. RSVP and Registration
+
+Participants should be able to:
+
+register
+
+RSVP (Going / Interested)
+
+cancel registration
+
+see their registered events dashboard
+
+7. QR Code Check-In
+
+When a participant registers:
+
+Generate a QR code ticket.
+
+During the event:
+Organizers scan QR codes to mark attendance.
+
+8. Organizer Dashboard
+
+Organizers should see:
+
+total registrations
+
+attendee list
+
+revenue from ticket sales
+
+event analytics
+
+export CSV of participants
+
+9. Notifications
+
+Send:
+
+registration confirmation
+
+event reminders
+
+updates from organizer
+
+Use:
+email notifications.
+
+10. Search and Discovery
+
+Participants should be able to:
+
+Search events by:
+
+college
+
+category
+
+location
+
+date
+
+11. Security and Production Requirements
+
+The app must include:
+
+input validation
+
+rate limiting
+
+secure authentication
+
+environment variables
+
+API error handling
+
+database migrations
+
+scalable folder structure
+
+production logging
+
+Suggested Database Schema
+
+Tables should include:
+
+Users
+Colleges
+Events
+Registrations
+Payments
+Tickets
+InvitedColleges
+Attendance
+
+UI Requirements
+
+Modern clean UI similar to:
+
+Eventbrite
+Devfolio
+Luma
+
+Pages required:
+
+Home
+Browse Events
+Event Page
+Create Event
+Dashboard
+My Registrations
+Admin Panel
+Login / Signup
+
+Folder Structure
+
+Follow a professional structure like:
+
+/frontend
+/components
+/pages
+/hooks
+
+/backend
+/controllers
+/routes
+/models
+/middleware
+/services
+
+/prisma
+/schema.prisma
+Additional Smart Features (Optional but Recommended)
+
+Include some innovative features:
+
+AI Event Description Generator
+
+Organizer can generate event descriptions using AI.
+
+Waitlist System
+
+If event is full → users join waitlist.
+
+Team Registration
+
+Useful for hackathons.
+
+Calendar Integration
+
+Add event to Google Calendar.
+
+Deliverables
+
+Generate:
+
+Full backend API
+
+Database schema
+
+Frontend UI
+
+Authentication system
+
+Payment integration
+
+Deployment instructions
+
+Environment variable setup
+
+Example seed data
+
+Goal
+
+Build a production-quality SaaS-like event platform specifically designed for college events and inter-college competitions, demonstrating strong full-stack engineering and real-world system design.
